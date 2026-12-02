@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Consumption Forecast</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Electricity Consumption Forecasting</h1>
+            <p>Household Energy Consumption Prediction System</p>
+        </header>
+
+        <section class="status-card">
+            <h2>API Status</h2>
+            <p id="apiStatus">Checking server...</p>
+        </section>
+
+        <section class="forecast-card">
+            <h2>Next 24 Hours Forecast</h2>
+            <button id="forecastButton">Generate Forecast</button>
+            <p id="message"></p>
+
+            <div class="chart-container">
+                <canvas id="forecastChart"></canvas>
+            </div>
+        </section>
+
+        <section class="table-card">
+            <h2>Forecast Results</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date and Time</th>
+                        <th>Predicted Consumption (kW)</th>
+                    </tr>
+                </thead>
+                <tbody id="forecastTable"></tbody>
+            </table>
+        </section>
+
+        <footer>
+            <p>Laboratory Work №8 | Variant 12</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
